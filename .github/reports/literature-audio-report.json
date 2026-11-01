@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-10-03T07:46:19Z",
-  "ok": 475,
+  "generatedAt": "2026-11-01T04:03:09Z",
+  "ok": 474,
   "repaired": [],
-  "broken": []
+  "broken": [
+    {
+      "shareId": "journey-under-the-midnight-sun-002",
+      "title": "The Well-Tempered Clavier I · Fugue No. 2 in C minor, BWV 847",
+      "url": "https://archive.org/download/bach-well-tempered-clavier-book-1/Kimiko%20Ishizaka%20-%20Bach-%20Well-Tempered%20Clavier%2C%20Book%201%20-%2004%20Fugue%20No.%202%20in%20C%20minor%2C%20BWV%20847.mp3",
+      "source": "https://archive.org/details/bach-well-tempered-clavier-book-1"
+    }
+  ]
 }
